@@ -1,0 +1,1 @@
+The idea of this project is to create an app that will based on users coordinates, find many routes that suggest where he could go on a run, With that it will also decide whether user should run in current weather conditions or not
