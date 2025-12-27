@@ -11,3 +11,12 @@ In the end all the weather data is summed up and then based on score I have deci
 Right now this page is subject to change as it asks users questions on their condition and past runs to recommend whether the user should run, but I will probably implement a method for checking from health data of other apps to decide users run score.
 
 # Finding a route
+
+The current idea is next: 
+Im creating a circle in a certain radius in which I will call OSM API to fetch all runnable/walkable routes in that radius. In that circle I'm adding all paths to a graph that has current node and its options of traversal, that is actually two closest nodes to it and their distances. That graph is used to find all routes using BFS, and adding all possibilities that are equal to wanted distance.
+
+Right now I have come across an issue of too many possible routes. When fetching from OSM in a place that has many roads: e.g. capital city Belgrade, the search takes too long and takes up too much memory so it causes StackOverflow.
+
+<img width="706" height="680" alt="image" src="https://github.com/user-attachments/assets/eec20eb1-f3d3-470e-b0c5-cdb2619e86ae" />
+
+
