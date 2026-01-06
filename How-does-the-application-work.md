@@ -1,6 +1,6 @@
 # Main screen
 
-<img width="1852" height="1041" alt="image" src="https://github.com/user-attachments/assets/dd35df8c-b512-48ac-a62e-913bec5bbd5d" />
+<img width="764" height="550" alt="image" src="https://github.com/user-attachments/assets/b83c9d97-c2a2-4af4-951b-8be132fc77e7" />
 
 User is presented with simple UI and two options to choose from:
 * Should I run - Requires location and Strava login and returns users run score
@@ -8,12 +8,17 @@ User is presented with simple UI and two options to choose from:
 
 ## Should I run
 
-Clicking on this options
-<img width="1852" height="1041" alt="image" src="https://github.com/user-attachments/assets/28e24928-a6c6-4840-9450-93b193b0ed1f" />
+Clicking on this option, prompts user to sign into their Strava account
 
-Shows a loading screen after which, if score is properly calculated shows next screen: 
+<img width="783" height="602" alt="image" src="https://github.com/user-attachments/assets/9c0ad09f-85f7-4dc0-9186-89a03010dd05" />
 
-<img width="1852" height="1041" alt="image" src="https://github.com/user-attachments/assets/c18d1da1-61e0-447e-b63d-af7f60e43e5d" />
+And then approve of needed data
+
+<img width="457" height="606" alt="image" src="https://github.com/user-attachments/assets/71f2de12-6392-4757-ba30-fc53679c50a0" />
+
+Then, if score is properly calculated shows next screen: 
+
+<img width="670" height="462" alt="image" src="https://github.com/user-attachments/assets/b5aa315d-4f36-4d0d-953b-e892d4a4d8f6" />
 
 Here if score says user can go on a run, he can choose to return to main screen or go to route searcher.
 
