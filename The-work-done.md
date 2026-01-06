@@ -14,7 +14,13 @@ I had an idea of fetching data of smart devices like watches and other tech, and
 
 The most popular running application in the world for runners already collects the data I need, and that is Strava. Strava is equivalent of Instagram but for runners, they can share their runs, where and when they ran, how long, and it even collects their HR data from smart devices  if they choose so. So the best thing I can do is attach to their API and get data from there.
 
-But there was a slight "issue". Users have to log in into their Strava account in order for the app to get a token which will fetch their data from the API. As the route searching was my primary goal, and decision on whether user should run was secondary, I decided it was best to split up those two functionalities and notify users that they have to sign in for recommendation but they don't have to if they just want to find a route for running.
+But there was a slight "hurdle". Users have to log in into their Strava account in order for the app to get a token which will fetch their data from the API. As the route searching was my primary goal, and decision on whether user should run was secondary, I decided it was best to split up those two functionalities and notify users that they have to sign in for recommendation but they don't have to if they just want to find a route for running.
+
+In the end the logic is next. User logs in on Strava and just waits for calculation of score that decides whether he should run and what kind of run he should go on, based off of weather conditions and his running metrics.
+
+I have taken into account intensity of last run, amount of times user ran in the last 7 days, and how recently he last ran. In the end all of these scores were given weighs where recency is the most important, as user who already ran in the last 24 hours probably shouldn't force himself on a run again.
+
+_Note: All of these calculations are for the average runner and should not be taken in global. There are runners who can run in much worse conditions than what my decision algorithm forbids, but this is some average value that is generally considered acceptable for run_
 
 # Finding a route
 
