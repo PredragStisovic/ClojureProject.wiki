@@ -2,13 +2,19 @@
 
 I have configured a call to weatherAPI that for provided location returns all the data regarding weather conditions for that location. Then, based on that data I have went through some parameters I deemed fitting for whether user should run (extremes in temperature, rain, wind, visibility) and gave weighted scores for each of these parameters.
 
-For example: in extreme temperature conditions, like >35 degrees Celsius(to reduce risk of heat stroke) or less than zero degrees Celsius(because of risk of ice on the trails) I have given those weight of 0, for subideal temperatures the weight is 0.5 and ideal conditions are 1.
+For example: in extreme temperature conditions, like >35 degrees Celsius(to reduce risk of heat stroke) or less than zero degrees Celsius(because of risk of ice on the trails) I have given those weight of 0, for sub-ideal temperatures the weight is 0.5 and ideal conditions are 1.
 
 In the end all the weather data is summed up and then based on score I have decided that score less than 1.5 indicates conditions that are really not suited for running outside, and system recommends running inside, score between 1.5 and 2.5 indicates user should run outside but warns that conditions are not ideal, and all other cases say user should run outside.
 
 # User data
 
-Right now this page is subject to change as it asks users questions on their condition and past runs to recommend whether the user should run, but I will probably implement a method for checking from health data of other apps to decide users run score.
+The first and naive approach I had was asking users how they felt, how much they ran during their last run, and if they had any pain. Then, my professor nudged me in a right direction with a sentence: "User would really like if they never had to type anything at all and the application could read their mind", and that is where it clicked for me. 
+
+I had an idea of fetching data of smart devices like watches and other tech, and use that data for my app, but that required two seperate native applications for both IOS and Android, which I could not afford neither money or time wise, so I came up with a better idea. 
+
+The most popular running application in the world for runners already collects the data I need, and that is Strava. Strava is equivalent of Instagram but for runners, they can share their runs, where and when they ran, how long, and it even collects their HR data from smart devices  if they choose so. So the best thing I can do is attach to their API and get data from there.
+
+But there was a slight "issue". Users have to log in into their Strava account in order for the app to get a token which will fetch their data from the API. As the route searching was my primary goal, and decision on whether user should run was secondary, I decided it was best to split up those two functionalities and notify users that they have to sign in for recommendation but they don't have to if they just want to find a route for running.
 
 # Finding a route
 
