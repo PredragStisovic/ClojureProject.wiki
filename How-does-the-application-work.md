@@ -24,7 +24,7 @@ Here if score says user can go on a run, he can choose to return to main screen 
 
 ## Where should I run
 
-<img width="1852" height="1041" alt="image" src="https://github.com/user-attachments/assets/bd2dd508-a35b-405e-b82e-cabce11fc47d" />
+<img width="826" height="340" alt="image" src="https://github.com/user-attachments/assets/9270f5da-c127-4b9a-b760-206051051e46" />
 
 Here, user can set a distance he wants to run and the unit of distance he wants to use (kilometers or miles as most popular) and after that he can click and wait for route finding
 
