@@ -59,6 +59,6 @@ For each neighboring node, we calculate a tentative cost by adding the distance 
 
 Once the search terminates, the path is reconstructed by following the recorded predecessor links from the final node back to the start node.
 
-This process is repeated for multiple target nodes to generate a set of candidate routes. To introduce variability, a subset of target nodes is selected randomly. All successfully generated routes are then collected and converted into GPX format, allowing them to be displayed on maps or exported to fitness tracking applications.
+This process is repeated for multiple target nodes to generate a set of candidate routes. To introduce variability, a subset of target nodes is selected randomly. All successfully generated routes can then be collected and converted into GPX format, allowing them to be displayed on maps or exported to fitness tracking applications.
 
 The final output includes the user’s starting location, the requested distance, and a list of generated routes, each with its corresponding path and total distance.
