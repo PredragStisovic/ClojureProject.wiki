@@ -5,3 +5,7 @@ This is an application made in Clojure as an idea to create something that could
 Clone the project on your device and run the main file, this will start a server at localhost with port 8080.
 
 You can interact via postman with this server but more user friendly UI exists [here](https://github.com/PredragStisovic/ClojureProject-FE)
+
+When you also clone this project and run it with command `npm run dev` accessing it is simple at port 3000. 
+
+If you want more details on how this app came to be and how to interact with it, you can go to other pages of this wiki.
