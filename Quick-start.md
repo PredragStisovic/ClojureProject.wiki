@@ -4,4 +4,4 @@ This is an application made in Clojure as an idea to create something that could
 
 Clone the project on your device and run the main file, this will start a server at localhost with port 8080.
 
-You can interact via postman with this server but more user friendly UI exists at [text](url)
+You can interact via postman with this server but more user friendly UI exists [here](https://github.com/PredragStisovic/ClojureProject-FE)
